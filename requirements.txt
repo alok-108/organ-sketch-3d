@@ -1,0 +1,13 @@
+torch
+torchvision
+fastapi
+uvicorn
+opencv-python
+monai
+nibabel
+trimesh
+scikit-image
+matplotlib
+python-multipart
+requests
+tqdm
